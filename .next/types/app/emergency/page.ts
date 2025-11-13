@@ -1,4 +1,4 @@
-// File: D:\updated life-line Capital\src\app\emergency\page.tsx
+// File: D:\life network\Sahdev_Sharma_CSE1_Lifeline-Network\src\app\emergency\page.tsx
 import * as entry from '../../../../src/app/emergency/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
